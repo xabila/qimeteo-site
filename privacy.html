@@ -72,7 +72,7 @@
 
     <div class="legal-card">
       <h1 class="legal-title">Politique de Confidentialité</h1>
-      <span class="legal-updated">Dernière mise à jour : 11 Novembre 2026</span>
+      <span class="legal-updated">Dernière mise à jour : 29 novembre 2026</span>
 
       <div class="legal-content">
         <h2>1. Traitement Local sur Votre Appareil</h2>
@@ -93,9 +93,9 @@
           Avec votre accord explicite, QiMétéo lit les titres et les horaires de vos événements à venir afin de les comparer au score du jour et aux Créneaux d'Or, et vous permet d'ajouter un créneau favorable à votre agenda en un clic. QiMétéo ne modifie pas vos autres événements et n'envoie jamais le contenu de votre agenda à un serveur.
         </p>
 
-        <h2>4. Boussole & Position</h2>
+        <h2>4. Boussole & Magnétomètre (Zéro GPS)</h2>
         <p>
-          Lorsque vous ouvrez la boussole énergétique, l'application demande l'accès « lorsque l'app est active » uniquement pour lire le cap magnétique de votre iPhone ou iPad et afficher l'orientation en direct. Aucune coordonnée GPS n'est enregistrée ni transmise. En cas de refus, un curseur manuel reste disponible.
+          Lorsque vous ouvrez la boussole énergétique, l'application lit directement le magnétomètre matériel de votre iPhone ou iPad afin d'afficher l'orientation en direct, sans demander d'autorisation de localisation GPS. Aucune coordonnée GPS n'est demandée, enregistrée ni transmise. Un curseur manuel reste également disponible.
         </p>
 
         <h2>5. Notifications</h2>
@@ -108,17 +108,22 @@
           Les abonnements QiMétéo Premium sont traités par l'App Store d'Apple et vérifiés via <strong>RevenueCat</strong> (gestion du droit « premium » et restauration des achats à l'aide d'un identifiant pseudonyme et du jeton d'attribution Apple AdServices le cas échéant). QiMétéo n'a jamais accès à vos coordonnées bancaires.
         </p>
 
-        <h2>7. Mesure d'Usage Pseudonyme (Hébergement UE, sans adresse IP)</h2>
+        <h2>7. Mesure d'Usage Pseudonyme (Hébergement UE)</h2>
         <p>
-          Les versions distribuées envoient des événements d'usage pseudonymes à notre outil statistique <strong>Mixpanel</strong>, hébergé dans l'Union européenne, avec collecte d'adresse IP désactivée. Aucun suivi publicitaire inter-applications (IDFA) n'est utilisé.
+          Les versions distribuées envoient des événements d'usage pseudonymes à notre outil statistique <strong>Mixpanel</strong>, hébergé dans l'Union européenne. À partir de l'adresse IP de la requête (et du pays de boutique App Store / région de l'appareil), Mixpanel déduit un pays et une ville approximatifs, sans GPS et sans localisation précise. Cette localisation approximative sert exclusivement à la mesure d'usage : elle n'est utilisée ni pour le suivi inter-applications ni pour la publicité. Mixpanel écarte l'adresse IP après ce calcul et ne la conserve pas. Aucun identifiant publicitaire (IDFA) n'est utilisé.
         </p>
         <p>
-          Ces statistiques anonymisées permettent d'améliorer l'application à l'aide d'un identifiant aléatoire propre à l'installation (modèle d'appareil, langue, statut d'abonnement, écrans consultés, année de naissance, objectif principal d'onboarding et note d'humeur du journal).
+          Ces statistiques permettent d'améliorer l'application à l'aide d'un identifiant aléatoire propre à l'installation (modèle d'appareil, langue, pays/région, statut d'abonnement, écrans consultés, année de naissance, objectif principal d'onboarding et note d'humeur du journal).
         </p>
 
         <h2>8. Conservation, Suppression & Contact</h2>
         <p>
           Pour toute question ou pour demander la suppression des données d'analyse associées à l'identifiant de votre appareil, écrivez à : <a href="mailto:xlarrodeapp+qimeteo@gmail.com" class="text-gold"><strong>xlarrodeapp+qimeteo@gmail.com</strong></a>
+        </p>
+
+        <h2 lang="en">9. Privacy Summary (English)</h2>
+        <p lang="en">
+          <strong>QiMétéo</strong> (iOS &amp; iPadOS, published by Xavier Larrodé) computes all daily forecasts, 2-hour windows, compass alignments, and synergy readings locally on your device. Birth dates, partner profiles, and journal notes remain on-device. The live compass uses the hardware magnetometer without requesting GPS permissions. Subscriptions are processed by Apple and verified via RevenueCat. Distributed builds send pseudonymous product analytics to Mixpanel in the EU: Mixpanel derives an approximate country and city from the request IP (alongside Storefront/device country) without GPS, uses this coarse location for analytics only (never for tracking or advertising), and discards the IP address immediately after lookup. Contact: <a href="mailto:xlarrodeapp+qimeteo@gmail.com" class="text-gold"><strong>xlarrodeapp+qimeteo@gmail.com</strong></a>.
         </p>
       </div>
     </div>
